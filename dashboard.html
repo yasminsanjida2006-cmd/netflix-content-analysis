@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Netflix Content Analysis Dashboard</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', Arial, sans-serif;
+      background: linear-gradient(135deg, #0f0c29, #302b63, #24243e);
+      color: white;
+      margin: 0;
+      padding: 30px 20px;
+      min-height: 100vh;
+    }
+    h1 {
+      text-align: center;
+      font-size: 38px;
+      margin-bottom: 5px;
+      background: linear-gradient(90deg, #FF6B9D, #FFC107, #00D4FF);
+      -webkit-background-clip: text;
+      background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+    p.sub { text-align: center; color: #b8b8d1; margin-top: 0; }
+
+    .cards { display: flex; flex-wrap: wrap; gap: 18px; justify-content: center; margin: 30px 0; }
+    .card {
+      background: rgba(255, 255, 255, 0.08);
+      border-radius: 14px;
+      padding: 20px;
+      width: 190px;
+      text-align: center;
+      border-top: 5px solid;
+    }
+    .card h2 { margin: 0; font-size: 28px; }
+    .card p { margin: 6px 0 0; color: #d0d0e8; }
+    .c1 { border-color: #FF6B9D; } .c1 h2 { color: #FF6B9D; }
+    .c2 { border-color: #00D4FF; } .c2 h2 { color: #00D4FF; }
+    .c3 { border-color: #FFC107; } .c3 h2 { color: #FFC107; }
+    .c4 { border-color: #2ECC71; } .c4 h2 { color: #2ECC71; }
+    .c5 { border-color: #B57BFF; } .c5 h2 { color: #B57BFF; }
+
+    .charts { display: flex; flex-wrap: wrap; gap: 22px; justify-content: center; }
+    .chart-box {
+      background: rgba(255, 255, 255, 0.06);
+      border-radius: 14px;
+      padding: 12px;
+    }
+    .chart-box img { width: 460px; max-width: 100%; border-radius: 10px; display: block; }
+    .b1 { border: 2px solid #FF6B9D; }
+    .b2 { border: 2px solid #FFC107; }
+    .b3 { border: 2px solid #2ECC71; }
+    .b4 { border: 2px solid #B57BFF; }
+  </style>
+</head>
+<body>
+  <h1>Netflix Content Analysis</h1>
+  <p class="sub">Analysis of 8,790 Movies and TV Shows</p>
+
+  <div class="cards">
+    <div class="card c1"><h2>8,790</h2><p>Total Titles</p></div>
+    <div class="card c2"><h2>6,126</h2><p>Movies</p></div>
+    <div class="card c3"><h2>2,664</h2><p>TV Shows</p></div>
+    <div class="card c4"><h2>United States</h2><p>Top Country</p></div>
+    <div class="card c5"><h2>2019</h2><p>Peak Year</p></div>
+  </div>
+
+  <div class="charts">
+    <div class="chart-box b1"><img src="chart1_type.png" alt="Movies vs TV Shows"></div>
+    <div class="chart-box b2"><img src="chart2_year.png" alt="Titles added per year"></div>
+    <div class="chart-box b3"><img src="chart3_countries.png" alt="Top 10 countries"></div>
+    <div class="chart-box b4"><img src="chart4_genres.png" alt="Top 10 genres"></div>
+  </div>
+</body>
+</html>
