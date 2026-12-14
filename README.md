@@ -3,7 +3,7 @@
 An exploratory data analysis of 8,790 Netflix Movies and TV Shows using Python (pandas and matplotlib), shown as an HTML dashboard.
 
 ## Live Dashboard
-(We will add the link after GitHub Pages is on)
+[Click here to view the dashboard](https://yasminsanjida2006-cmd.github.io/netflix-content-analysis/dashboard.html)
 
 ## Dataset
 Netflix Movies and TV Shows dataset from Kaggle (8,807 rows, 12 columns).
